@@ -1,6 +1,6 @@
 package proyectoED;
 
-public class proyecto1ED {
+public class proyectoED {
     public static void main(String[] args) {
         ProjectManager pm = new ProjectManager("EMP-01", "Laura", 50, true, 15);
         DesarrolladorSenior senior = new DesarrolladorSenior("EMP-02", "Carlos", 40, true, 10);

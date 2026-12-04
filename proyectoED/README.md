@@ -1,0 +1,2 @@
+Para poder ejecutar el código correctamente, hay que ejecutar el archivo "Main.java" que se encuentra dentro de la carpeta "salida_uml\proyectoED".
+Resumidamente, tuve que realizar un diagrama uml, para posteriormente, realizar el código mediante ingeniería directa basándome en el diagrama con el script de python, luego, generé un diagrama uml partiendo del código que tenía y cambié algunas cosas que antes no estaban implementadas, como por ejemplo los estados de las tareas.
